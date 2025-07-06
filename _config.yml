@@ -3,7 +3,7 @@ description: Engenharia e Ciência de Dados
 theme: just-the-docs
 
 url: https://leticiasbm.github.io/
-logo: "/assets/images/logo.png"
+logo: <p align = "center"> <img src="/assets/images/logo.png"> p>
 
 # aux_links:
 #  Template Repository: https://github.com/just-the-docs/just-the-docs-template
