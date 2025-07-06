@@ -5,5 +5,9 @@ theme: just-the-docs
 url: https://leticiasbm.github.io/
 logo: "/assets/images/logo.png"
 
+just_the_docs:
+  custom_css:
+    - /assets/css/custom.css
+
 # aux_links:
 #  Template Repository: https://github.com/just-the-docs/just-the-docs-template
