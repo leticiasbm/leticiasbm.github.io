@@ -1,5 +1,9 @@
 .site-logo img {
-  display: block;
+  display: inline-block;
   margin-left: auto;
   margin-right: auto;
+}
+
+.site-logo {
+  text-align: center;
 }
